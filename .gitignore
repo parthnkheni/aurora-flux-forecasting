@@ -1,0 +1,9 @@
+# data / large artifacts
+*.csv
+results/
+*.npz
+
+# editor / temp files
+*~
+*.swp
+.DS_Store
